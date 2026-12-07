@@ -1,5 +1,5 @@
-# -wi-ty-miko-aj
+# aplikacja grupa 3 święty mikołaj 
 
 projekt vibecoding świętego mikołaja streamlit
 
-ps zjadlo mi polskie znaki i nie poprawie tego XD
+
